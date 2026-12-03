@@ -275,11 +275,11 @@
       <caption>Collision energies (centre of mass) compared with the Planck energy. Plotted below on a logarithmic axis.</caption>
       <thead><tr><th scope="col">Machine or scale</th><th scope="col">Energy</th><th scope="col">Notes</th></tr></thead>
       <tbody>
-        <tr data-gev="1.36e4" data-label="LHC record"><th scope="row">LHC (record)</th><td>13.6 TeV</td><td>Run 3, since 2022; 26.7 km ring, 8.33 T dipoles; in Long Shutdown 3 since 29 June 2026
+        <tr data-key="lhc" data-gev="1.36e4" data-label="LHC record"><th scope="row">LHC (record)</th><td>13.6 TeV</td><td>Run 3, since 2022; 26.7 km ring, 8.33 T dipoles; in Long Shutdown 3 since 29 June 2026
           <a class="cite" href="#ref-cern-lhc">[CERN LHC]</a> <a class="cite" href="#ref-evans2008">[Evans 2008]</a> <a class="cite" href="#ref-cern-ls3">[CERN LS3]</a></td></tr>
-        <tr data-gev="8.5e4" data-label="FCC-hh baseline"><th scope="row">FCC-hh (proposed)</th><td>85 TeV</td><td>Feasibility-study baseline, 90.7 km ring, 14 T magnets, operation in the 2070s
+        <tr data-key="fcc" data-gev="8.5e4" data-label="FCC-hh baseline"><th scope="row">FCC-hh (proposed)</th><td>85 TeV</td><td>Feasibility-study baseline, 90.7 km ring, 14 T magnets, operation in the 2070s
           <a class="cite" href="#ref-fcc2025">[CERN Courier 2025]</a></td></tr>
-        <tr data-gev="1.220890e19" data-label="Planck energy"><th scope="row">Planck energy</th><td>1.220890 × 10<sup>19</sup> GeV</td><td><a class="cite" href="#ref-nist-ep">[CODATA 2022]</a></td></tr>
+        <tr data-key="planck" data-gev="1.220890e19" data-label="Planck energy"><th scope="row">Planck energy</th><td>1.220890 × 10<sup>19</sup> GeV</td><td><a class="cite" href="#ref-nist-ep">[CODATA 2022]</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -312,10 +312,15 @@
     </div>
     <figure class="chart">
       <div id="size-chart" class="chart-box"></div>
-      <figcaption>Logarithmic length axis (metres). Reference sizes: LHC circumference 26.7 km
-        <a class="cite" href="#ref-cern-lhc">[CERN LHC]</a>; Earth's mean diameter 12,742 km <a class="cite" href="#ref-nasa-earth">[NASA Earth]</a>;
-        1 astronomical unit = 149,597,870,700 m <a class="cite" href="#ref-iau2012">[IAU 2012]</a>; Milky Way ≈ 100,000
-        light-years across <a class="cite" href="#ref-nasa-mw">[NASA Milky Way]</a>. 1 light-year = c × 365.25 days
+      <figcaption>Logarithmic length axis (metres). Reference sizes:
+        <span class="ref-size" data-m="26659" data-label="LHC ring">LHC circumference 26,659 m</span>
+        <a class="cite" href="#ref-cern-lhc">[CERN LHC]</a>;
+        <span class="ref-size" data-m="1.2742e7" data-label="Earth">Earth's mean diameter 12,742 km</span>
+        <a class="cite" href="#ref-nasa-earth">[NASA Earth]</a>;
+        <span class="ref-size" data-m="149597870700" data-label="1 au">1 astronomical unit = 149,597,870,700 m</span>
+        <a class="cite" href="#ref-iau2012">[IAU 2012]</a>;
+        <span class="ref-size" data-ly="100000" data-label="Milky Way">Milky Way ≈ 100,000 light-years across</span>
+        <a class="cite" href="#ref-nasa-mw">[NASA Milky Way]</a>. 1 light-year = c × 365.25 days
         <a class="cite" href="#ref-nist-c">[CODATA c]</a>.</figcaption>
     </figure>
     <ul class="small">
@@ -350,6 +355,7 @@
   <h2 id="programmes-title">Reference programmes: what "accepted" looks like</h2>
   <p class="section-lede">Illustrative calibration, not a ranking. Cells show recognition markers we could verify.
     A dash means "not verified", not "absent". Founding-paper citation counts are fetched live from INSPIRE-HEP.</p>
+  <p id="inspire-status" class="small" aria-live="polite"></p>
   <div class="table-wrap">
     <table id="approaches" class="matrix">
       <caption>Recognition markers of established quantum gravity approaches. Columns: key early papers; a major review;
@@ -376,7 +382,7 @@
           <td>Loops <a class="cite" href="#ref-loops22">[Loops'22]</a> <a class="cite" href="#ref-loops26">[Loops'26]</a></td>
           <td><span class="inspire" data-inspire-recid="238290"><a href="https://inspirehep.net/literature/238290">INSPIRE</a></span></td>
         </tr>
-        <tr class="ap ap-spinfoam" data-key="spinfoam" data-name="Spin foams" data-events="1997|Reisenberger & Rovelli: sum over surfaces;1998|Barrett & Crane; Baez;2008|EPRL vertex;2013|Perez, Living Reviews">
+        <tr class="ap ap-spinfoam" data-key="spinfoam" data-name="Spin foams" data-events="1997|Reisenberger & Rovelli: sum over surfaces;1998|Barrett & Crane, Baez;2008|EPRL vertex;2013|Perez, Living Reviews">
           <th scope="row">Spin foams</th>
           <td><a class="cite" href="#ref-reisenberger1997">[Reisenberger 1997]</a> <a class="cite" href="#ref-barrett1998">[Barrett 1998]</a> <a class="cite" href="#ref-engle2008">[Engle 2008]</a></td>
           <td>Living Rev. 2013 <a class="cite" href="#ref-perez2013">[Perez 2013]</a></td>
@@ -404,7 +410,7 @@
           <td>Part I (Percacci)</td><td>Session D3</td><td>—</td>
           <td><span class="inspire" data-inspire-recid="418310"><a href="https://inspirehep.net/literature/418310">INSPIRE</a></span> <span class="small">(Reuter 1998; Weinberg 1979 is mostly cited via its book)</span></td>
         </tr>
-        <tr class="ap ap-gft" data-key="gft" data-name="Group field theory" data-events="1992|Boulatov; Ooguri: lattice/group field models;2000|De Pietri, Freidel, Krasnov & Rovelli;2005|Freidel review;2016|Carrozza review">
+        <tr class="ap ap-gft" data-key="gft" data-name="Group field theory" data-events="1992|Boulatov, Ooguri: lattice and group field models;2000|De Pietri, Freidel, Krasnov & Rovelli;2005|Freidel review;2016|Carrozza review">
           <th scope="row">Group field theory</th>
           <td><a class="cite" href="#ref-boulatov1992">[Boulatov 1992]</a> <a class="cite" href="#ref-ooguri1992">[Ooguri 1992]</a></td>
           <td>IJTP 2005 <a class="cite" href="#ref-freidel2005">[Freidel 2005]</a>; SIGMA 2016 <a class="cite" href="#ref-carrozza2016">[Carrozza 2016]</a></td>
