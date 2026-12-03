@@ -1,0 +1,17 @@
+# Local editor / agent config (preview launch config stays local)
+.claude/
+.vscode/
+.idea/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Secrets and local config — never commit
+.env
+.env.*
+
+# Python caches from any local helper runs
+__pycache__/
+*.pyc
+.venv/
