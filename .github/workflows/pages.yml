@@ -3,6 +3,10 @@
 # Based on GitHub's official static Pages starter workflow:
 #   https://github.com/actions/starter-workflows/blob/main/pages/static.yml
 # Action versions checked against each action's latest release on 2026-12-03.
+#
+# Upload and deploy are separate jobs (as in GitHub's Jekyll/Hugo starter workflows) because deploy-pages@v5
+# intermittently reports "No artifacts named github-pages" when it runs in the same job right after the upload:
+# the artifact can take seconds to become visible (https://github.com/actions/deploy-pages/issues/451).
 name: Deploy site to GitHub Pages
 
 on:
@@ -22,10 +26,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  upload:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -36,6 +37,22 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: site        # only the site folder is published (README, .github stay out)
+
+  deploy:
+    needs: upload           # the job boundary gives the artifact time to become visible
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true   # a lookup miss is retried once below instead of failing the run
+        uses: actions/deploy-pages@v5
+      - name: Wait before retrying (artifact visibility lag, see issue #451)
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - name: Retry deploy
+        id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
