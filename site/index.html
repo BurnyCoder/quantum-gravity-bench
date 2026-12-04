@@ -70,8 +70,10 @@
     <div class="hero-foot">
       <button type="button" id="causal-set-toggle" class="pill-button" aria-pressed="false" hidden>Pause animation</button>
       <p class="hero-caption">Background: a <em>causal set</em>, i.e. points sprinkled at random into flat spacetime and
-        linked by their causal order, the starting point of one quantum gravity approach
-        <a class="cite" href="#ref-bombelli1987">[Bombelli 1987]</a>. It stands in for all the reference programmes, not as a favourite.</p>
+        linked by their causal order. Causal set theory proposes such discrete orders as the fundamental structure of
+        spacetime <a class="cite" href="#ref-bombelli1987">[Bombelli 1987]</a>; random (Poisson) sprinkling is how it
+        generates sets that approximate a given spacetime <a class="cite" href="#ref-surya2019">[Surya 2019, §3]</a>.
+        It stands in for all the reference programmes, not as a favourite.</p>
     </div>
   </div>
 </section>
@@ -104,8 +106,9 @@
       <p>Direct tests of Planck-scale physics are out of reach. With today's accelerator technology a collider reaching
         the Planck energy would span hundreds to tens of thousands of light-years (<a href="#experiment">calculator
         below</a>). In practice physicists judge quantum gravity proposals by internal consistency, recovery of known
-        physics, explanatory reach and indirect observational constraints, through peer review, follow-up work, review
-        articles and conferences. The bench uses that existing process as its measuring instrument, much as the Clay
+        physics, explanatory reach and indirect observational constraints
+        <a class="cite" href="#ref-carlip2001">[Carlip 2001, §10]</a> <a class="cite" href="#ref-visions2025">[Visions 2025]</a>,
+        through peer review, follow-up work, review articles and conferences. The bench uses that existing process as its measuring instrument, much as the Clay
         Millennium Prize requires "general acceptance in the global mathematics community" two years after publication
         <a class="cite" href="#ref-clay-rules">[Clay rules]</a>.</p>
       <p>The bar also rewards <strong>filtering</strong>. Only work that survives peer review and attracts independent
@@ -113,8 +116,10 @@
         only proposals worth an expert's time.</p>
       <h3 id="attribution">Attribution classes</h3>
       <table class="compact">
-        <caption>Who originated the work? Adapted from the contribution types tracked in the AI-contributions wiki for Erdős
-          problems <a class="cite" href="#ref-tao-erdos">[Erdős AI wiki]</a>.</caption>
+        <caption>Who originated the work? Our own scheme, inspired by the contribution categories of the AI-contributions
+          wiki for Erdős problems (AI standalone, alongside or building on the literature, or collaborating with humans;
+          plus secondary uses such as literature search and formalization) <a class="cite" href="#ref-tao-erdos">[Erdős AI wiki]</a>.
+          The wiki has no "undisclosed" category; class U is ours.</caption>
         <thead><tr><th scope="col">Class</th><th scope="col">Meaning</th><th scope="col">Can pass?</th></tr></thead>
         <tbody>
           <tr><th scope="row"><span class="badge badge-a">A</span> AI-originated</th><td>Core idea and main derivations by an AI system; humans verify, check and write up.</td><td>Yes</td></tr>
@@ -153,8 +158,8 @@
   </div>
   <p class="note"><strong>How this was checked:</strong> searches of arXiv, the INSPIRE-HEP literature database, the web and
     press coverage for quantum gravity proposals whose papers attribute the core idea to an AI system. We found none.
-    In July 2025 xAI's Elon Musk predicted Grok might discover new physics within a year
-    <a class="cite" href="#ref-rollingstone2025">[Rolling Stone 2025]</a>; we found no such quantum gravity result. Missed
+    In July 2025 xAI's Elon Musk said Grok "might discover new physics next year, and within two years, I'd say almost
+    certainly" <a class="cite" href="#ref-rollingstone2025">[Rolling Stone 2025]</a>; we found no such quantum gravity result. Missed
     something? <a href="https://github.com/BurnyCoder/quantum-gravity-bench/issues">Open an issue</a>.</p>
 
   <h3 id="watchlist">Watchlist</h3>
@@ -163,7 +168,8 @@
   <article class="card watch" aria-labelledby="w1-title">
     <header class="watch-head">
       <h4 id="w1-title"><a href="https://arxiv.org/abs/2611.34924">An algebraic quantization of gravity from the null cone</a></h4>
-      <p class="watch-meta">V. Chandrasekaran (sole author, Stanford) · arXiv:2611.34924 [hep-th; cross-listed gr-qc, math-ph] ·
+      <p class="watch-meta">V. Chandrasekaran (sole author; Leinweber Institute for Theoretical Physics, Stanford) ·
+        arXiv:2611.34924 [hep-th; cross-listed gr-qc, math-ph] ·
         v1 25 Nov 2026, v2 30 Nov 2026 <a class="cite" href="#ref-chandrasekaran2026">[Chandrasekaran 2026]</a></p>
       <p class="watch-tags"><span class="status status-contested">Status: contested</span>
         <span class="badge badge-c">Class C</span> <span class="tag">Milestone M1 only</span></p>
@@ -173,11 +179,12 @@
       <dd>A background-independent quantization of vacuum general relativity in four dimensions, built on intersecting null
         cones. It argues that the Hilbert space of a bounded causal diamond is finite-dimensional, and claims to recover
         the Bekenstein–Hawking entropy with a logarithmic correction and the semiclassical Einstein equations at one loop.
-        No matter fields.</dd>
+        Vacuum gravity: no matter fields in the 4D theory (a toy model in §2 couples JT gravity to a scalar).</dd>
       <dt>AI involvement (paper's own acknowledgements)</dt>
       <dd>Several of the calculations and proofs were developed over many months of back-and-forth work with OpenAI's
         GPT-6 Astra (about 400M tokens), with compute provided by OpenAI. The paper does not attribute the core idea to the
-        AI, so it is class&nbsp;C (AI-assisted) and cannot pass under rules v1.0.</dd>
+        AI, so it is class&nbsp;C (AI-assisted) and cannot pass under rules v1.0. The acknowledgements also thank "my
+        OpenAI colleagues", which matters for the independence rules below.</dd>
       <dt>Milestones</dt>
       <dd>M1 met (public preprint with attribution statement). M2–M5 not met: not peer-reviewed as of 2026-12-03.</dd>
       <dt>Critiques</dt>
@@ -248,7 +255,9 @@
         <li>Uptake papers must not themselves be class A or U. AI-generated papers cannot certify each other.</li>
         <li>Citation counts are shown for context only and are <strong>never used for scoring</strong>. Critiques, comments and
           publicity inflate them. The Mogni comment above is itself a citation.</li>
-        <li>Self-citations follow the INSPIRE definition: any shared author <a class="cite" href="#ref-inspire-metrics">[INSPIRE metrics]</a>.</li>
+        <li>Self-citations follow the INSPIRE definition: citations from papers by the cited paper's authors or their
+          co-authors on any paper (for papers with more than 20 authors, the collaboration name)
+          <a class="cite" href="#ref-inspire-metrics">[INSPIRE metrics]</a>.</li>
       </ul>
     </div>
     <div class="card">
@@ -268,7 +277,9 @@
   <p class="section-lede">Quantum gravitational effects are expected to become strong near the Planck energy,
     E<sub>P</sub> = m<sub>P</sub>c² ≈ 1.220890 × 10<sup>19</sup> GeV <a class="cite" href="#ref-nist-ep">[CODATA 2022]</a>
     (Planck length 1.616255 × 10<sup>-35</sup> m <a class="cite" href="#ref-nist-lp">[CODATA 2022]</a>).
-    The most energetic collider ever run reached 13.6 TeV.</p>
+    The most energetic collider ever run reached a proton–proton centre-of-mass energy of 13.6 TeV; the
+    highest-energy cosmic rays reach roughly 30 times that in collisions with air nuclei, still about 10<sup>13</sup>
+    below E<sub>P</sub>.</p>
 
   <div class="table-wrap">
     <table id="machines" class="compact">
@@ -279,6 +290,9 @@
           <a class="cite" href="#ref-cern-lhc">[CERN LHC]</a> <a class="cite" href="#ref-evans2008">[Evans 2008]</a> <a class="cite" href="#ref-cern-ls3">[CERN LS3]</a></td></tr>
         <tr data-key="fcc" data-gev="8.5e4" data-label="FCC-hh baseline"><th scope="row">FCC-hh (proposed)</th><td>85 TeV</td><td>Feasibility-study baseline, 90.7 km ring, 14 T magnets, operation in the 2070s
           <a class="cite" href="#ref-fcc2025">[CERN Courier 2025]</a></td></tr>
+        <tr data-key="uhecr" data-gev="4.3e5" data-label="UHE cosmic ray"><th scope="row">Cosmic ray, 10<sup>20</sup> eV (natural, fixed target)</th><td>≈ 430 TeV</td><td>√s = √(2E m<sub>p</sub>c²) for a proton on a nucleon at rest, about 30× the LHC
+          <a class="cite" href="#ref-pdg-cosmic">[PDG 2025 cosmic rays]</a>; highest observed event 3.2 × 10<sup>20</sup> eV
+          <a class="cite" href="#ref-bird1995">[Bird 1995]</a>. Not a controllable experiment</td></tr>
         <tr data-key="planck" data-gev="1.220890e19" data-label="Planck energy"><th scope="row">Planck energy</th><td>1.220890 × 10<sup>19</sup> GeV</td><td><a class="cite" href="#ref-nist-ep">[CODATA 2022]</a></td></tr>
       </tbody>
     </table>
@@ -321,8 +335,8 @@
         <span class="ref-size" data-m="149597870700" data-label="1 au">1 astronomical unit = 149,597,870,700 m</span>
         <a class="cite" href="#ref-iau2012">[IAU 2012]</a>;
         <span class="ref-size" data-ly="100000" data-label="Milky Way">Milky Way ≈ 100,000 light-years across</span>
-        <a class="cite" href="#ref-nasa-mw">[NASA Milky Way]</a>. 1 light-year = c × 365.25 days
-        <a class="cite" href="#ref-nist-c">[CODATA c]</a>.</figcaption>
+        <a class="cite" href="#ref-nasa-mw">[NASA Milky Way]</a>. 1 light-year = c × one Julian year of 365.25 days
+        <a class="cite" href="#ref-iau-ly">[IAU]</a> <a class="cite" href="#ref-nist-c">[CODATA c]</a>.</figcaption>
     </figure>
     <ul class="small">
       <li>The ring figure only expresses the magnetic-bending requirement and assumes dipoles fill the whole ring. It is
@@ -330,8 +344,9 @@
         energies it would dominate completely <a class="cite" href="#ref-pdg-colliders">[PDG 2025]</a>.</li>
       <li>"A collider the size of our galaxy" is a popular phrasing <a class="cite" href="#ref-hossenfelder2010">[Hossenfelder 2010]</a>.
         Loeb estimates about 10,000 light-years for a linear collider with existing technology
-        <a class="cite" href="#ref-loeb2021">[Loeb 2021]</a>. Zimmermann notes that only at field strengths near the
-        Schwinger critical field could ~10<sup>10</sup> m suffice <a class="cite" href="#ref-zimmermann2018">[Zimmermann 2018]</a>.
+        <a class="cite" href="#ref-loeb2021">[Loeb 2021]</a>. Zimmermann estimates that at the Schwinger critical field
+        (~10<sup>12</sup> MV/m), which he calls an ultimate limit, a circular or linear collider of about 10<sup>10</sup> m
+        could reach the Planck scale <a class="cite" href="#ref-zimmermann2018">[Zimmermann 2018]</a>.
         At 100 MV/m the calculator gives roughly an eighth of the Milky Way's diameter: enormous, but smaller than a galaxy.</li>
     </ul>
   </div>
@@ -342,7 +357,9 @@
       <li>Gamma-ray-burst photon timing bounds a <em>linear</em> energy dependence of the speed of light above the Planck
         scale: E<sub>QG,1</sub> &gt; 1.2 E<sub>P</sub> from GRB 090510 <a class="cite" href="#ref-abdo2009">[Abdo 2009]</a>,
         &gt; 7.6 E<sub>P</sub> in a later analysis <a class="cite" href="#ref-vasileiou2013">[Vasileiou 2013]</a>, and
-        &gt; 10 E<sub>P</sub> from GRB 221009A <a class="cite" href="#ref-lhaaso2024">[LHAASO 2024]</a>. These constrain one
+        &gt; 1.0 × 10<sup>20</sup> GeV ≈ 8 E<sub>P</sub> (subluminal; 1.1 × 10<sup>20</sup> GeV ≈ 9 E<sub>P</sub> superluminal)
+        from GRB 221009A, values its abstract summarises as "&gt; 10 times" E<sub>P</sub>
+        <a class="cite" href="#ref-lhaaso2024">[LHAASO 2024]</a>. These constrain one
         specific kind of Lorentz-invariance violation, not quantum gravity as a whole.</li>
       <li>Tabletop experiments that would witness gravitationally induced entanglement have been proposed
         <a class="cite" href="#ref-bose2017">[Bose 2017]</a> <a class="cite" href="#ref-marletto2017">[Marletto 2017]</a>.</li>
@@ -385,7 +402,7 @@
         </tr>
         <tr class="ap ap-spinfoam" data-key="spinfoam" data-name="Spin foams" data-events="1997|Reisenberger & Rovelli: sum over surfaces;1998|Barrett & Crane, Baez;2008|EPRL vertex;2013|Perez, Living Reviews">
           <th scope="row">Spin foams</th>
-          <td><a class="cite" href="#ref-reisenberger1997">[Reisenberger 1997]</a> <a class="cite" href="#ref-barrett1998">[Barrett 1998]</a> <a class="cite" href="#ref-engle2008">[Engle 2008]</a></td>
+          <td><a class="cite" href="#ref-reisenberger1997">[Reisenberger 1997]</a> <a class="cite" href="#ref-barrett1998">[Barrett 1998]</a> <a class="cite" href="#ref-baez1998">[Baez 1998]</a> <a class="cite" href="#ref-engle2008">[Engle 2008]</a></td>
           <td>Living Rev. 2013 <a class="cite" href="#ref-perez2013">[Perez 2013]</a></td>
           <td>Part III</td><td>Session D1</td><td>—</td>
           <td><span class="inspire" data-inspire-recid="427449"><a href="https://inspirehep.net/literature/427449">INSPIRE</a></span></td>
@@ -413,7 +430,7 @@
         </tr>
         <tr class="ap ap-gft" data-key="gft" data-name="Group field theory" data-events="1992|Boulatov, Ooguri: lattice and group field models;2000|De Pietri, Freidel, Krasnov & Rovelli;2005|Freidel review;2016|Carrozza review">
           <th scope="row">Group field theory</th>
-          <td><a class="cite" href="#ref-boulatov1992">[Boulatov 1992]</a> <a class="cite" href="#ref-ooguri1992">[Ooguri 1992]</a></td>
+          <td><a class="cite" href="#ref-boulatov1992">[Boulatov 1992]</a> <a class="cite" href="#ref-ooguri1992">[Ooguri 1992]</a> <a class="cite" href="#ref-depietri2000">[De Pietri 2000]</a></td>
           <td>IJTP 2005 <a class="cite" href="#ref-freidel2005">[Freidel 2005]</a>; SIGMA 2016 <a class="cite" href="#ref-carrozza2016">[Carrozza 2016]</a></td>
           <td>Part III (Oriti)</td><td>—</td><td>—</td>
           <td><span class="inspire" data-inspire-recid="332744"><a href="https://inspirehep.net/literature/332744">INSPIRE</a></span></td>
@@ -432,10 +449,10 @@
           <td>Part V (Majid, noncommutative spacetime)</td><td>Session D3</td><td>—</td>
           <td><span class="inspire" data-inspire-recid="419238"><a href="https://inspirehep.net/literature/419238">INSPIRE</a></span> <span class="small">(Chamseddine &amp; Connes 1997)</span></td>
         </tr>
-        <tr class="ap ap-twistor" data-key="twistor" data-name="Twistor theory" data-events="1967|Penrose: twistor algebra;1976|Penrose: nonlinear gravitons;2017|Atiyah, Dunajski & Mason review">
+        <tr class="ap ap-twistor" data-key="twistor" data-name="Twistor theory" data-events="1967|Penrose: twistor algebra;1973|Penrose & MacCallum, Physics Reports review;1976|Penrose: nonlinear gravitons;2017|Atiyah, Dunajski & Mason review">
           <th scope="row">Twistor theory</th>
           <td><a class="cite" href="#ref-penrose1967">[Penrose 1967]</a> <a class="cite" href="#ref-penrose1976">[Penrose 1976]</a></td>
-          <td>Proc. R. Soc. A 2017 <a class="cite" href="#ref-atiyah2017">[Atiyah 2017]</a></td>
+          <td>Phys. Rep. 1973 <a class="cite" href="#ref-penrose1973">[Penrose 1973]</a>; Proc. R. Soc. A 2017 <a class="cite" href="#ref-atiyah2017">[Atiyah 2017]</a></td>
           <td>—</td><td>—</td><td>—</td>
           <td><span class="inspire" data-inspire-recid="51186"><a href="https://inspirehep.net/literature/51186">INSPIRE</a></span></td>
         </tr>
@@ -468,12 +485,13 @@
       <tbody>
         <tr><td>Recover classical general relativity at low energies (the "zeroth test")</td><td><a class="cite" href="#ref-carlip2001">[Carlip 2001, §10.1]</a> <a class="cite" href="#ref-smolin2003">[Smolin 2003, §2.1]</a></td></tr>
         <tr><td>Reproduce Hawking radiation and account statistically for Bekenstein–Hawking entropy</td><td><a class="cite" href="#ref-carlip2001">[Carlip 2001, §10.2]</a> <a class="cite" href="#ref-smolin2003">[Smolin 2003, §2.1]</a></td></tr>
-        <tr><td>Be a consistent quantum theory: unitarity, causality, stability</td><td><a class="cite" href="#ref-visions2025">[Visions 2025, §2.2]</a></td></tr>
+        <tr><td>Be a consistent quantum theory: unitarity, causality, stability (the same report records disagreement on
+          how unitarity applies in quantum gravity)</td><td><a class="cite" href="#ref-visions2025">[Visions 2025, §2.2]</a></td></tr>
         <tr><td>Say what happens at the singularities of classical general relativity</td><td><a class="cite" href="#ref-smolin2003">[Smolin 2003, §2.1]</a> <a class="cite" href="#ref-kiefer2006">[Kiefer 2006]</a></td></tr>
-        <tr><td>Allow a small positive cosmological constant</td><td><a class="cite" href="#ref-smolin2003">[Smolin 2003, §2.1]</a> <a class="cite" href="#ref-carlip2001">[Carlip 2001, §10.1]</a></td></tr>
+        <tr><td>Allow a small positive cosmological constant (Smolin); a classical limit with a nearly vanishing one (Carlip)</td><td><a class="cite" href="#ref-smolin2003">[Smolin 2003, §2.1]</a> <a class="cite" href="#ref-carlip2001">[Carlip 2001, §10.1]</a></td></tr>
         <tr><td>Background independence (argued for by some, not universally required)</td><td><a class="cite" href="#ref-smolin2003">[Smolin 2003, §2.1]</a> <a class="cite" href="#ref-kiefer2006">[Kiefer 2006]</a></td></tr>
         <tr><td>Make predictions, e.g. whether Lorentz invariance is exact, ideally testable now or soon</td><td><a class="cite" href="#ref-smolin2003">[Smolin 2003, §2.1]</a></td></tr>
-        <tr><td>For a theory of everything: unify gravity with matter and the other interactions</td><td><a class="cite" href="#ref-smolin2003">[Smolin 2003, §2.2–2.4]</a> <a class="cite" href="#ref-kiefer2006">[Kiefer 2006]</a></td></tr>
+        <tr><td>For a theory of everything: unify gravity with matter and the other interactions</td><td><a class="cite" href="#ref-smolin2003">[Smolin 2003, §2.3]</a> <a class="cite" href="#ref-kiefer2006">[Kiefer 2006]</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -489,9 +507,11 @@
     <ul>
       <li><strong>Composition:</strong> cross-approach, with at least one member each from string theory, loop quantum
         gravity/spin foams, discrete approaches (causal sets, CDT), asymptotic safety and quantum gravity phenomenology.</li>
-      <li><strong>Review format:</strong> blind, journal-style referee reports, as in the First Proof benchmark
-        <a class="cite" href="#ref-firstproof2026">[First Proof 2026]</a>. Blinding is imperfect once a preprint is public, and
-        reports say so.</li>
+      <li><strong>Review format:</strong> blind, journal-style referee reports, as in the second batch of the First Proof
+        benchmark, where anonymised AI solutions were graded by about 30 expert referees in a double-blind journal-style
+        process <a class="cite" href="#ref-firstproof2026b">[First Proof 2026b]</a> (the first batch had no formal
+        refereeing <a class="cite" href="#ref-firstproof2026">[First Proof 2026a]</a>). Blinding is imperfect once a
+        preprint is public, and reports say so.</li>
       <li><strong>Conflicts of interest:</strong> referees declare employment, funding and recent co-authorship with the
         submitting lab, and recuse themselves.</li>
     </ul>
@@ -509,8 +529,9 @@
 <!-- ============================== CONTEXT ============================== -->
 <section id="context" class="section" aria-labelledby="context-title">
   <h2 id="context-title">Context: AI in theoretical physics, 2025–2026</h2>
-  <p class="section-lede">AI systems now solve many well-posed research problems. Whether one can originate a new research
-    programme is the open question this bench tracks. None of the items below is a quantum gravity theory.</p>
+  <p class="section-lede">AI systems are credited with contributions to a growing number of well-posed research problems,
+    several still disputed or unverified (table). Whether one can originate a new research programme is the open
+    question this bench tracks. None of the items below is a quantum gravity theory.</p>
   <div class="table-wrap">
     <table class="compact">
       <caption>Selected claims of AI contributions to physics and mathematical physics, with their status as of 2026-12-03.</caption>
@@ -519,8 +540,8 @@
         <tr><td>Sep 2025</td><td>Google DeepMind and collaborators find new families of unstable singularities in fluid equations <a class="cite" href="#ref-deepmind2025">[DeepMind 2025]</a></td><td>Preprint; does not resolve Navier–Stokes</td></tr>
         <tr><td>Nov 2025</td><td>Hsu: a paper in Physics Letters B whose main idea, he says, originated with GPT-5 <a class="cite" href="#ref-hsu2026">[Hsu 2026]</a> <a class="cite" href="#ref-hsu-substack2025">[Hsu blog 2025]</a></td><td>Published; disputed <a class="cite" href="#ref-oppenheim2025">[Oppenheim 2025]</a> <a class="cite" href="#ref-diosi2026">[Diósi 2026]</a></td></tr>
         <tr><td>Feb 2026</td><td>GPT-5.2 Pro conjectures a formula for single-minus gluon tree amplitudes, later proved, in a paper with human co-authors <a class="cite" href="#ref-guevara2026">[Guevara 2026]</a> <a class="cite" href="#ref-openai-gluon2026">[OpenAI 2026a]</a></td><td>Preprint</td></tr>
-        <tr><td>Sep 2026</td><td>OpenAI claims a proof of finite-time blow-up for 3D Navier–Stokes, with a Lean formalization <a class="cite" href="#ref-openai-ns2026">[OpenAI 2026b]</a></td><td>Lab claim; OpenAI says it will not claim the prize</td></tr>
-        <tr><td>Oct–Nov 2026</td><td>OpenAI's proof of existence of quantum Yang–Mills theory, affirmed by a committee led by David Gross; the mass gap remains open <a class="cite" href="#ref-sciam2026">[Scientific American 2026]</a></td><td>Committee-affirmed (existence only)</td></tr>
+        <tr><td>Sep 2026</td><td>OpenAI claims a proof of finite-time blow-up for 3D Navier–Stokes driven by a smooth external force (Clay statements C and D), with a Lean formalization <a class="cite" href="#ref-openai-ns2026">[OpenAI 2026b]</a></td><td>Lab claim; not independently verified. Many experts call the tuned force a loophole <a class="cite" href="#ref-sciam2026b">[Scientific American 2026b]</a>; a preprint argues the Lean proof does not match the written proof <a class="cite" href="#ref-bastounis2026">[Bastounis 2026]</a>. OpenAI says it will not claim the prize</td></tr>
+        <tr><td>Oct–Nov 2026</td><td>OpenAI's proof of existence of quantum Yang–Mills theory, affirmed by an OpenAI-convened committee led by David Gross; the mass gap remains open <a class="cite" href="#ref-sciam2026">[Scientific American 2026a]</a></td><td>Affirmed by OpenAI-convened committee (existence only)</td></tr>
         <tr><td>Nov 2026</td><td>The watchlist preprint above (class C) <a class="cite" href="#ref-chandrasekaran2026">[Chandrasekaran 2026]</a></td><td>Contested</td></tr>
       </tbody>
     </table>
@@ -529,17 +550,20 @@
     <div class="card">
       <h3>Problem-solving benchmarks</h3>
       <p>Physics benchmarks measure solving posed problems: TPBench <a class="cite" href="#ref-tpbench2025">[TPBench 2025]</a>,
-        CritPt, where the best base model scored 5.7% in 2025 <a class="cite" href="#ref-critpt2025">[CritPt 2025]</a>, and
-        TheoPhysEval, where a 2026 model scored 98% on 50 unpublished research-level problems (its authors flag possible
-        memorization) <a class="cite" href="#ref-theophyseval2026">[TheoPhysEval 2026]</a>. Quantum Gravity Bench measures
+        CritPt, where the best base model scored 5.7% in 2025 (GPT-5 high; about 10% with coding tools)
+        <a class="cite" href="#ref-critpt2025">[CritPt 2025, v3]</a>, and TheoPhysEval, where the best agent (GPT-6 Astra
+        run in Codex, with literature search and scripting tools) scored 98% on 50 unpublished research-level problems;
+        because accuracy barely dropped without web search, its authors infer "significant memorization of the literature"
+        <a class="cite" href="#ref-theophyseval2026">[TheoPhysEval 2026]</a>. Quantum Gravity Bench measures
         something different: whether a new framework survives the community's judgement over years.</p>
     </div>
     <div class="card">
       <h3>The filtering problem</h3>
       <p>arXiv now requires prior peer review for computer-science review and position papers, citing an LLM-driven influx
-        (a CS policy, not hep-th) <a class="cite" href="#ref-arxiv-cs2025">[arXiv 2025]</a>. It has since added submission
-        rate limits <a class="cite" href="#ref-404media2026">[404 Media 2026]</a> and year-long suspensions for submitting
-        unchecked LLM output <a class="cite" href="#ref-cerncourier2026">[CERN Courier 2026]</a>. Sabine Hossenfelder expects
+        (a CS policy, not hep-th) <a class="cite" href="#ref-arxiv-cs2025">[arXiv 2025]</a>. Since then it has enforced
+        year-long suspensions for submitting unchecked LLM output, described as enforcement of existing rules rather than
+        a new rule <a class="cite" href="#ref-cerncourier2026">[CERN Courier 2026]</a>, and added submission rate limits
+        <a class="cite" href="#ref-404media2026">[404 Media 2026]</a>. Sabine Hossenfelder expects
         "an AI slop period in the foundations" <a class="cite" href="#ref-woit2025">[Woit 2025, comment]</a>, and "vibe
         physics" entered the vocabulary in 2025 <a class="cite" href="#ref-gizmodo2025">[Gizmodo 2025]</a>.</p>
     </div>
@@ -554,12 +578,18 @@
       <h3>Limitations</h3>
       <ul>
         <li><strong>Recognition is not truth.</strong> Accepted programmes can be wrong, and none of the reference programmes
-          has been experimentally confirmed. The bench measures acceptance as a research programme, not correctness.</li>
-        <li><strong>Slow signal.</strong> The reviews cited above appeared from about one year (Hořava–Lifshitz, 2009 → 2010)
-          to over three decades (causal sets, 1987 → 2019) after the first listed paper (timeline above). A correct theory
-          can fail the bench for a long time: false negatives are expected.</li>
-        <li><strong>Sociology.</strong> Community judgement can favour established styles and well-connected authors. The
-          independence rules reduce gaming but cannot remove these biases.</li>
+          has been experimentally confirmed <a class="cite" href="#ref-addazi2022">[Addazi 2022]</a>. The bench measures
+          acceptance as a research programme, not correctness.</li>
+        <li><strong>Slow signal.</strong> The earliest major review cited for each approach appeared from about one year
+          (Hořava–Lifshitz, 2009 → 2010) to over three decades (causal sets, 1987 → 2019) after the first listed paper
+          (timeline above). Shorter lecture-note reviews can come earlier, e.g. for causal sets in 2003
+          <a class="cite" href="#ref-sorkin2005">[Sorkin 2005]</a>. A correct theory can fail the bench for a long time:
+          false negatives are expected.</li>
+        <li><strong>Sociology.</strong> Community judgement can favour established styles and well-connected authors: the
+          "Matthew effect" in scientific credit <a class="cite" href="#ref-merton1968">[Merton 1968]</a>, and, as evidence
+          from another field, single-blind reviewers favouring famous authors and top institutions in a controlled
+          experiment <a class="cite" href="#ref-tomkins2017">[Tomkins 2017]</a>. The independence rules reduce gaming but
+          cannot remove these biases.</li>
         <li><strong>Thresholds are judgement calls.</strong> "10 papers, 3 groups, 2 years" is a proposal calibrated
           loosely on the precedents above, open to revision through the changelog.</li>
         <li><strong>Search coverage.</strong> The leaderboard rests on our searches; corrections are welcome.</li>
@@ -601,102 +631,114 @@
   <h2 id="references-title">References</h2>
   <p class="small">Links checked on 2026-12-03. INSPIRE-HEP API: <a href="https://github.com/inspirehep/rest-api-doc">documentation</a>.</p>
   <ol class="refs">
+    <li id="ref-404media2026">404 Media (5 Oct 2026). arXiv is rate limiting submissions because it can't keep up with AI slop. <a href="https://404media.co/arxiv-is-rate-limiting-submissions-because-it-cant-keep-up-with-ai-slop">404media.co</a></li>
     <li id="ref-abdo2009">Abdo, A. A. et al. (Fermi LAT/GBM) (2009). A limit on the variation of the speed of light arising from quantum gravity effects. <i>Nature</i> 462, 331–334. <a href="https://doi.org/10.1038/nature08574">doi:10.1038/nature08574</a></li>
+    <li id="ref-firstproof2026">Abouzaid, M. et al. (2026a). First Proof. <a href="https://arxiv.org/abs/2602.05192">arXiv:2602.05192</a> · <a href="https://1stproof.org">1stproof.org</a></li>
+    <li id="ref-firstproof2026b">Abouzaid, M., Srivastava, N., Ward, R. &amp; Williams, L. (2026b). First Proof second batch. <a href="https://arxiv.org/abs/2606.18119">arXiv:2606.18119</a> · <a href="https://1stproof.org/second-batch.html">1stproof.org</a></li>
     <li id="ref-addazi2022">Addazi, A. et al. (2022). Quantum gravity phenomenology at the dawn of the multi-messenger era — A review. <i>Prog. Part. Nucl. Phys.</i> 125, 103948. <a href="https://arxiv.org/abs/2111.05659">arXiv:2111.05659</a></li>
+    <li id="ref-pdg-cosmic">Alvarez-Muñiz, J., Cao, Z., Katz, U. F., Mertsch, P. &amp; Spiering, C. (2025). Cosmic rays. In Particle Data Group, <i>Review of Particle Physics</i>. <a href="https://pdg.lbl.gov/2025/reviews/rpp2025-rev-cosmic-rays.pdf">pdg.lbl.gov (PDF)</a></li>
     <li id="ref-ambjorn1998">Ambjørn, J. &amp; Loll, R. (1998). Non-perturbative Lorentzian quantum gravity, causality and topology change. <i>Nucl. Phys. B</i> 536, 407. <a href="https://doi.org/10.1016/S0550-3213(98)00692-0">doi</a> · <a href="https://arxiv.org/abs/hep-th/9805108">arXiv:hep-th/9805108</a></li>
-    <li id="ref-ambjorn2004">Ambjørn, J., Jurkiewicz, J. &amp; Loll, R. (2004). Emergence of a 4D world from causal quantum gravity. <i>Phys. Rev. Lett.</i> 93, 131301. <a href="https://doi.org/10.1103/PhysRevLett.93.131301">doi</a> · <a href="https://arxiv.org/abs/hep-th/0404156">arXiv:hep-th/0404156</a></li>
     <li id="ref-ambjorn2012">Ambjørn, J., Görlich, A., Jurkiewicz, J. &amp; Loll, R. (2012). Nonperturbative quantum gravity. <i>Phys. Rep.</i> 519, 127. <a href="https://doi.org/10.1016/j.physrep.2012.03.007">doi</a></li>
+    <li id="ref-ambjorn2004">Ambjørn, J., Jurkiewicz, J. &amp; Loll, R. (2004). Emergence of a 4D world from causal quantum gravity. <i>Phys. Rev. Lett.</i> 93, 131301. <a href="https://doi.org/10.1103/PhysRevLett.93.131301">doi</a> · <a href="https://arxiv.org/abs/hep-th/0404156">arXiv:hep-th/0404156</a></li>
     <li id="ref-arxiv-cs2025">arXiv blog (31 Oct 2025). Attention authors: updated practice for review articles and position papers in arXiv CS category. <a href="https://blog.arxiv.org/2025/10/31/attention-authors-updated-practice-for-review-articles-and-position-papers-in-arxiv-cs-category/">blog.arxiv.org</a></li>
     <li id="ref-ashtekar1986">Ashtekar, A. (1986). New variables for classical and quantum gravity. <i>Phys. Rev. Lett.</i> 57, 2244. <a href="https://doi.org/10.1103/PhysRevLett.57.2244">doi</a></li>
     <li id="ref-ashtekar2004">Ashtekar, A. &amp; Lewandowski, J. (2004). Background independent quantum gravity: a status report. <i>Class. Quantum Grav.</i> 21, R53. <a href="https://doi.org/10.1088/0264-9381/21/15/R01">doi</a> · <a href="https://arxiv.org/abs/gr-qc/0404018">arXiv:gr-qc/0404018</a></li>
     <li id="ref-atiyah2017">Atiyah, M., Dunajski, M. &amp; Mason, L. J. (2017). Twistor theory at fifty: from contour integrals to twistor strings. <i>Proc. R. Soc. A</i> 473, 20170530. <a href="https://doi.org/10.1098/rspa.2017.0530">doi</a></li>
+    <li id="ref-baez1998">Baez, J. C. (1998). Spin foam models. <i>Class. Quantum Grav.</i> 15, 1827. <a href="https://doi.org/10.1088/0264-9381/15/7/004">doi</a> · <a href="https://arxiv.org/abs/gr-qc/9709052">arXiv:gr-qc/9709052</a></li>
+    <li id="ref-handbook2024">Bambi, C., Modesto, L. &amp; Shapiro, I. (eds.) (2024). <i>Handbook of Quantum Gravity</i>. Springer. <a href="https://doi.org/10.1007/978-981-99-7681-2">doi:10.1007/978-981-99-7681-2</a></li>
     <li id="ref-barrett1998">Barrett, J. W. &amp; Crane, L. (1998). Relativistic spin networks and quantum gravity. <i>J. Math. Phys.</i> 39, 3296. <a href="https://doi.org/10.1063/1.532254">doi</a></li>
+    <li id="ref-bastounis2026">Bastounis, A., Circelli, F. &amp; Hansen, A. C. (2026). Navier–Stokes lost in translation: why Lean verification of AI autoformalisation does not guarantee correct natural language proofs. <a href="https://arxiv.org/abs/2610.08144">arXiv:2610.08144</a></li>
+    <li id="ref-bird1995">Bird, D. J. et al. (Fly's Eye) (1995). Detection of a cosmic ray with measured energy well beyond the expected spectral cutoff due to cosmic microwave radiation. <i>Astrophys. J.</i> 441, 144. <a href="https://doi.org/10.1086/175344">doi</a> · <a href="https://arxiv.org/abs/astro-ph/9410067">arXiv:astro-ph/9410067</a></li>
     <li id="ref-bombelli1987">Bombelli, L., Lee, J., Meyer, D. &amp; Sorkin, R. D. (1987). Space-time as a causal set. <i>Phys. Rev. Lett.</i> 59, 521. <a href="https://doi.org/10.1103/PhysRevLett.59.521">doi</a></li>
     <li id="ref-bose2017">Bose, S. et al. (2017). A spin entanglement witness for quantum gravity. <i>Phys. Rev. Lett.</i> 119, 240401. <a href="https://arxiv.org/abs/1707.06050">arXiv:1707.06050</a></li>
     <li id="ref-boulatov1992">Boulatov, D. V. (1992). A model of three-dimensional lattice gravity. <i>Mod. Phys. Lett. A</i> 7, 1629. <a href="https://doi.org/10.1142/S0217732392001324">doi</a> · <a href="https://arxiv.org/abs/hep-th/9202074">arXiv:hep-th/9202074</a></li>
+    <li id="ref-visions2025">Buoninfante, L. et al. (2025). Visions in quantum gravity. <i>SciPost Phys. Comm. Rep.</i> 11. <a href="https://doi.org/10.21468/SciPostPhysCommRep.11">doi</a> · <a href="https://arxiv.org/abs/2412.08696">arXiv:2412.08696</a></li>
     <li id="ref-carlip2001">Carlip, S. (2001). Quantum gravity: a progress report. <i>Rep. Prog. Phys.</i> 64, 885. <a href="https://doi.org/10.1088/0034-4885/64/8/301">doi</a> · <a href="https://arxiv.org/abs/gr-qc/0108040">arXiv:gr-qc/0108040</a></li>
     <li id="ref-carrozza2016">Carrozza, S. (2016). Flowing in group field theory space: a review. <i>SIGMA</i> 12, 070. <a href="https://doi.org/10.3842/SIGMA.2016.070">doi</a></li>
-    <li id="ref-cern-lhc">CERN. The Large Hadron Collider. <a href="https://home.cern/science/accelerators/large-hadron-collider">home.cern</a></li>
-    <li id="ref-cern-ls3">CERN. Long Shutdown 3. <a href="https://home.cern/science/long-shutdown-3">home.cern</a></li>
+    <li id="ref-fcc2025">CERN Courier (2025). FCC feasibility study complete. <a href="https://cerncourier.com/a/fcc-feasibility-study-complete/">cerncourier.com</a></li>
     <li id="ref-cerncourier2026">CERN Courier (23 Jul 2026). arXiv's one-strike rule on AI. <a href="https://cerncourier.com/a/arxivs-one-strike-rule-on-ai/">cerncourier.com</a></li>
+    <li id="ref-cern-ls3">CERN. Long Shutdown 3. <a href="https://home.cern/science/long-shutdown-3">home.cern</a></li>
+    <li id="ref-cern-lhc">CERN. The Large Hadron Collider. <a href="https://home.cern/science/accelerators/large-hadron-collider">home.cern</a></li>
     <li id="ref-chamseddine1997">Chamseddine, A. H. &amp; Connes, A. (1997). The spectral action principle. <i>Commun. Math. Phys.</i> 186, 731. <a href="https://doi.org/10.1007/s002200050126">doi</a> · <a href="https://arxiv.org/abs/hep-th/9606001">arXiv:hep-th/9606001</a></li>
+    <li id="ref-theophyseval2026">Chandra, A. R. et al. (2026). TheoPhysEval: assessing AI agents at autonomous theoretical physics problem solving. <a href="https://arxiv.org/abs/2610.16733">arXiv:2610.16733</a></li>
     <li id="ref-chandrasekaran2026">Chandrasekaran, V. (2026). An algebraic quantization of gravity from the null cone. <a href="https://arxiv.org/abs/2611.34924">arXiv:2611.34924</a> (v2, 30 Nov 2026; acknowledgements in the <a href="https://arxiv.org/html/2611.34924v2">HTML version</a>)</li>
+    <li id="ref-tpbench2025">Chung, D. J. H. et al. (2025). Theoretical Physics Benchmark (TPBench): a dataset and study of AI reasoning capabilities in theoretical physics. <i>Mach. Learn.: Sci. Technol.</i> 6, 030505. <a href="https://doi.org/10.1088/2632-2153/adfcb0">doi</a> · <a href="https://arxiv.org/abs/2502.15815">arXiv:2502.15815</a></li>
     <li id="ref-clay-rules">Clay Mathematics Institute. Rules for the Millennium Prize Problems. <a href="https://www.claymath.org/millennium-problems/rules/">claymath.org</a></li>
     <li id="ref-connes1996">Connes, A. (1996). Gravity coupled with matter and the foundation of non-commutative geometry. <i>Commun. Math. Phys.</i> 182, 155. <a href="https://doi.org/10.1007/BF02506388">doi</a></li>
     <li id="ref-cost-qgmm">COST Action CA18108. Quantum gravity phenomenology in the multi-messenger approach (2019–2023). <a href="https://www.cost.eu/actions/CA18108/">cost.eu</a></li>
     <li id="ref-cost-bridgeqg">COST Action CA23130. Bridging high and low energies in search of quantum gravity (2024–2028). <a href="https://cost.eu/actions/CA23130">cost.eu</a></li>
-    <li id="ref-critpt2025">Zhu, M. et al. (2025). Probing the critical point (CritPt) of AI reasoning: a frontier physics research benchmark. <a href="https://arxiv.org/abs/2509.26574">arXiv:2509.26574</a></li>
-    <li id="ref-deepmind2025">Google DeepMind (18 Sep 2025). Discovering new solutions to century-old problems in fluid dynamics; paper: Wang, Y. et al., Discovery of unstable singularities. <a href="https://deepmind.google/blog/discovering-new-solutions-to-century-old-problems-in-fluid-dynamics/">blog</a> · <a href="https://arxiv.org/abs/2509.14185">arXiv:2509.14185</a></li>
+    <li id="ref-depietri2000">De Pietri, R., Freidel, L., Krasnov, K. &amp; Rovelli, C. (2000). Barrett–Crane model from a Boulatov–Ooguri field theory over a homogeneous space. <i>Nucl. Phys. B</i> 574, 785. <a href="https://doi.org/10.1016/S0550-3213(00)00005-5">doi</a> · <a href="https://arxiv.org/abs/hep-th/9907154">arXiv:hep-th/9907154</a></li>
     <li id="ref-diosi2026">Diósi, L. (2026). Comment on "Relativistic covariance and nonlinear quantum mechanics: Tomonaga–Schwinger analysis". <a href="https://arxiv.org/abs/2602.06845">arXiv:2602.06845</a></li>
     <li id="ref-dfr1995">Doplicher, S., Fredenhagen, K. &amp; Roberts, J. E. (1995). The quantum structure of spacetime at the Planck scale and quantum fields. <i>Commun. Math. Phys.</i> 172, 187. <a href="https://doi.org/10.1007/BF02104515">doi</a></li>
     <li id="ref-engle2008">Engle, J., Livine, E., Pereira, R. &amp; Rovelli, C. (2008). LQG vertex with finite Immirzi parameter. <i>Nucl. Phys. B</i> 799, 136. <a href="https://doi.org/10.1016/j.nuclphysb.2008.02.018">doi</a> · <a href="https://arxiv.org/abs/0711.0146">arXiv:0711.0146</a></li>
     <li id="ref-tao-erdos">Erdős problems project. AI contributions to Erdős problems (wiki). <a href="https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems">github.com/teorth/erdosproblems</a></li>
     <li id="ref-evans2008">Evans, L. &amp; Bryant, P. (eds.) (2008). LHC Machine. <i>JINST</i> 3, S08001. <a href="https://doi.org/10.1088/1748-0221/3/08/S08001">doi</a></li>
-    <li id="ref-fcc2025">CERN Courier (2025). FCC feasibility study complete. <a href="https://cerncourier.com/a/fcc-feasibility-study-complete/">cerncourier.com</a></li>
-    <li id="ref-firstproof2026">Abouzaid, M. et al. (2026). First Proof. <a href="https://arxiv.org/abs/2602.05192">arXiv:2602.05192</a>; results of batch 2: <a href="https://arxiv.org/abs/2606.18119">arXiv:2606.18119</a>; <a href="https://1stproof.org">1stproof.org</a></li>
     <li id="ref-freidel2005">Freidel, L. (2005). Group field theory: an overview. <i>Int. J. Theor. Phys.</i> 44, 1769. <a href="https://doi.org/10.1007/s10773-005-8894-1">doi</a></li>
-    <li id="ref-gizmodo2025">Novak, M. (15 Jul 2025). Billionaires convince themselves AI chatbots are close to making new scientific discoveries. <i>Gizmodo</i>. <a href="https://gizmodo.com/billionaires-convince-themselves-ai-is-close-to-making-new-scientific-discoveries-2000629060">gizmodo.com</a></li>
+    <li id="ref-deepmind2025">Google DeepMind (18 Sep 2025). Discovering new solutions to century-old problems in fluid dynamics; paper: Wang, Y. et al., Discovery of unstable singularities. <a href="https://deepmind.google/blog/discovering-new-solutions-to-century-old-problems-in-fluid-dynamics/">blog</a> · <a href="https://arxiv.org/abs/2509.14185">arXiv:2509.14185</a></li>
     <li id="ref-gr24">GR24/Amaldi16 (Glasgow, 14–18 Jul 2025). Programme, quantum gravity parallel sessions D1–D4. <a href="https://iop.eventsair.com/gr24-amaldi16/programme">iop.eventsair.com</a></li>
     <li id="ref-green1984">Green, M. B. &amp; Schwarz, J. H. (1984). Anomaly cancellations in supersymmetric D = 10 gauge theory and superstring theory. <i>Phys. Lett. B</i> 149, 117. <a href="https://doi.org/10.1016/0370-2693(84)91565-X">doi</a></li>
     <li id="ref-guevara2026">Guevara, A., Lupsasca, A., Skinner, D., Strominger, A. &amp; Weil, K. (2026). Single-minus gluon tree amplitudes are nonzero. <a href="https://arxiv.org/abs/2602.12176">arXiv:2602.12176</a></li>
-    <li id="ref-handbook2024">Bambi, C., Modesto, L. &amp; Shapiro, I. (eds.) (2024). <i>Handbook of Quantum Gravity</i>. Springer. <a href="https://doi.org/10.1007/978-981-99-7681-2">doi:10.1007/978-981-99-7681-2</a></li>
     <li id="ref-horava2009">Hořava, P. (2009). Quantum gravity at a Lifshitz point. <i>Phys. Rev. D</i> 79, 084008. <a href="https://doi.org/10.1103/PhysRevD.79.084008">doi</a> · <a href="https://arxiv.org/abs/0901.3775">arXiv:0901.3775</a></li>
     <li id="ref-hossenfelder2010">Hossenfelder, S. (2010). Experimental search for quantum gravity. <a href="https://arxiv.org/abs/1010.3420">arXiv:1010.3420</a></li>
-    <li id="ref-hsu2026">Hsu, S. D. H. (2026). Relativistic covariance and nonlinear quantum mechanics: Tomonaga–Schwinger analysis. <i>Phys. Lett. B</i> 872, 140053 (preprint Nov 2025). <a href="https://doi.org/10.1016/j.physletb.2025.140053">doi</a> · <a href="https://arxiv.org/abs/2511.15935">arXiv:2511.15935</a></li>
     <li id="ref-hsu-substack2025">Hsu, S. (2 Dec 2025). Theoretical physics with generative AI. <a href="https://stevehsu.substack.com/p/theoretical-physics-with-generative">stevehsu.substack.com</a></li>
-    <li id="ref-iau2012">International Astronomical Union (2012). Resolution B2: re-definition of the astronomical unit of length (text hosted by Paris Observatory, SYRTE). <a href="https://syrte.obspm.fr/IAU_resolutions/IAUResol_2012_0.html">syrte.obspm.fr</a></li>
+    <li id="ref-hsu2026">Hsu, S. D. H. (2026). Relativistic covariance and nonlinear quantum mechanics: Tomonaga–Schwinger analysis. <i>Phys. Lett. B</i> 872, 140053 (preprint Nov 2025). <a href="https://doi.org/10.1016/j.physletb.2025.140053">doi</a> · <a href="https://arxiv.org/abs/2511.15935">arXiv:2511.15935</a></li>
     <li id="ref-inspire-metrics">INSPIRE-HEP. Citation metrics (definition of self-citations). <a href="https://help.inspirehep.net/knowledge-base/citation-metrics/">help.inspirehep.net</a></li>
+    <li id="ref-iau2012">International Astronomical Union (2012). Resolution B2: re-definition of the astronomical unit of length (text hosted by Paris Observatory, SYRTE). <a href="https://syrte.obspm.fr/IAU_resolutions/IAUResol_2012_0.html">syrte.obspm.fr</a></li>
+    <li id="ref-iau-ly">International Astronomical Union. Measuring the Universe (light-year: distance travelled by light in one Julian year). <a href="https://web.archive.org/web/20241226233838/https://www.iau.org/public/themes/measuring/">iau.org, archived 26 Dec 2024</a></li>
     <li id="ref-jacobson1995">Jacobson, T. (1995). Thermodynamics of spacetime: the Einstein equation of state. <i>Phys. Rev. Lett.</i> 75, 1260. <a href="https://doi.org/10.1103/PhysRevLett.75.1260">doi</a> · <a href="https://arxiv.org/abs/gr-qc/9504004">arXiv:gr-qc/9504004</a></li>
-    <li id="ref-kiefer2006">Kiefer, C. (2006). Quantum gravity: general introduction and recent developments. <i>Annalen der Physik</i> 518 (15), 129–148. <a href="https://doi.org/10.1002/andp.200651801-210">doi</a> · <a href="https://arxiv.org/abs/gr-qc/0508120">arXiv:gr-qc/0508120</a></li>
+    <li id="ref-kiefer2006">Kiefer, C. (2006). Quantum gravity: general introduction and recent developments. <i>Annalen der Physik</i> 518 (1–2), 129–148. <a href="https://doi.org/10.1002/andp.200651801-210">doi</a> · <a href="https://arxiv.org/abs/gr-qc/0508120">arXiv:gr-qc/0508120</a></li>
+    <li id="ref-rollingstone2025">Klee, M. (10 Jul 2025). Musk claims new version of 'MechaHitler' chatbot may 'discover new technologies' this year. <i>Rolling Stone</i>. <a href="https://www.rollingstone.com/culture/culture-news/elon-musk-grok-4-ai-chatbot-claims-new-technologies-1235382228/">rollingstone.com</a></li>
     <li id="ref-lhaaso2024">LHAASO Collaboration (2024). Stringent tests of Lorentz invariance violation from LHAASO observations of GRB 221009A. <i>Phys. Rev. Lett.</i> 133, 071501. <a href="https://doi.org/10.1103/PhysRevLett.133.071501">doi</a> · <a href="https://arxiv.org/abs/2402.06009">arXiv:2402.06009</a></li>
     <li id="ref-loeb2021">Loeb, A. (23 May 2021). How to avoid a cosmic catastrophe. <i>Scientific American</i>. <a href="https://www.scientificamerican.com/article/how-to-avoid-a-cosmic-catastrophe/">scientificamerican.com</a></li>
     <li id="ref-loll2020">Loll, R. (2020). Quantum gravity from causal dynamical triangulations: a review. <i>Class. Quantum Grav.</i> 37, 013002. <a href="https://doi.org/10.1088/1361-6382/ab57c7">doi</a> · <a href="https://arxiv.org/abs/1905.08669">arXiv:1905.08669</a></li>
     <li id="ref-loops22">Loops'22 (Lyon, 18–22 Jul 2022), with the history of the Loops series. <a href="https://indico.global/event/408/">indico.global</a></li>
     <li id="ref-loops26">Loops'26 (Hangzhou, 24–29 May 2026). <a href="https://indico.global/event/14381/">indico.global</a></li>
     <li id="ref-marletto2017">Marletto, C. &amp; Vedral, V. (2017). Gravitationally induced entanglement between two massive particles is sufficient evidence of quantum effects in gravity. <i>Phys. Rev. Lett.</i> 119, 240402. <a href="https://arxiv.org/abs/1707.06036">arXiv:1707.06036</a></li>
+    <li id="ref-merton1968">Merton, R. K. (1968). The Matthew effect in science. <i>Science</i> 159, 56–63. <a href="https://doi.org/10.1126/science.159.3810.56">doi</a></li>
     <li id="ref-mogni2026">Mogni, C. J. (2026). Comment on "An algebraic quantization of gravity from the null cone". <a href="https://arxiv.org/abs/2611.40520">arXiv:2611.40520</a></li>
     <li id="ref-mukhi2011">Mukhi, S. (2011). String theory: a perspective over the last 25 years. <i>Class. Quantum Grav.</i> 28, 153001. <a href="https://doi.org/10.1088/0264-9381/28/15/153001">doi</a> · <a href="https://arxiv.org/abs/1110.2569">arXiv:1110.2569</a></li>
     <li id="ref-mukohyama2010">Mukohyama, S. (2010). Hořava–Lifshitz cosmology: a review. <i>Class. Quantum Grav.</i> 27, 223101. <a href="https://doi.org/10.1088/0264-9381/27/22/223101">doi</a></li>
-    <li id="ref-nasa-earth">NASA NSSDCA. Earth fact sheet. <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html">nssdc.gsfc.nasa.gov</a></li>
     <li id="ref-nasa-mw">NASA Imagine the Universe. The Milky Way galaxy. <a href="https://imagine.gsfc.nasa.gov/science/featured_science/milkyway/">imagine.gsfc.nasa.gov</a></li>
+    <li id="ref-nasa-earth">NASA NSSDCA. Earth fact sheet. <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html">nssdc.gsfc.nasa.gov</a></li>
     <li id="ref-niedermaier2006">Niedermaier, M. &amp; Reuter, M. (2006). The asymptotic safety scenario in quantum gravity. <i>Living Rev. Relativ.</i> 9, 5. <a href="https://doi.org/10.12942/lrr-2006-5">doi</a></li>
-    <li id="ref-nist-c">NIST CODATA. Speed of light in vacuum (exact). <a href="https://physics.nist.gov/cgi-bin/cuu/Value?c">physics.nist.gov</a></li>
-    <li id="ref-nist-ep">NIST CODATA 2022. Planck mass energy equivalent in GeV. <a href="https://physics.nist.gov/cgi-bin/cuu/Value?plkmc2gev">physics.nist.gov</a></li>
     <li id="ref-nist-lp">NIST CODATA 2022. Planck length. <a href="https://physics.nist.gov/cgi-bin/cuu/Value?plkl">physics.nist.gov</a></li>
+    <li id="ref-nist-ep">NIST CODATA 2022. Planck mass energy equivalent in GeV. <a href="https://physics.nist.gov/cgi-bin/cuu/Value?plkmc2gev">physics.nist.gov</a></li>
+    <li id="ref-nist-c">NIST CODATA. Speed of light in vacuum (exact). <a href="https://physics.nist.gov/cgi-bin/cuu/Value?c">physics.nist.gov</a></li>
+    <li id="ref-gizmodo2025">Novak, M. (15 Jul 2025). Billionaires convince themselves AI chatbots are close to making new scientific discoveries. <i>Gizmodo</i>. <a href="https://gizmodo.com/billionaires-convince-themselves-ai-is-close-to-making-new-scientific-discoveries-2000629060">gizmodo.com</a></li>
     <li id="ref-ooguri1992">Ooguri, H. (1992). Topological lattice models in four dimensions. <i>Mod. Phys. Lett. A</i> 7, 2799. <a href="https://doi.org/10.1142/S0217732392004171">doi</a></li>
     <li id="ref-openai-gluon2026">OpenAI (13 Feb 2026). GPT-5.2 derives a new result in theoretical physics. <a href="https://openai.com/index/new-result-theoretical-physics/">openai.com</a></li>
     <li id="ref-openai-ns2026">OpenAI (8 Sep 2026). On the Navier–Stokes Millennium Prize problem. <a href="https://openai.com/index/navier-stokes-solution/">openai.com</a></li>
     <li id="ref-oppenheim2025">Oppenheim, J. (2025). Nonlinear quantum mechanics and artificial intelligence. <a href="https://arxiv.org/abs/2512.07809">arXiv:2512.07809</a></li>
     <li id="ref-oppenheim2026">Oppenheim, J. (26 Nov 2026). Has AI come for quantum gravity? <i>Post Quantum</i> (Substack). <a href="https://superposer.substack.com/p/has-ai-come-for-quantum-gravity">superposer.substack.com</a></li>
     <li id="ref-oriti2009">Oriti, D. (ed.) (2009). <i>Approaches to Quantum Gravity: Toward a New Understanding of Space, Time and Matter</i>. Cambridge University Press. <a href="https://assets.cambridge.org/97805218/60451/frontmatter/9780521860451_frontmatter.pdf">front matter and contents (PDF)</a></li>
-    <li id="ref-zimmermann2018">Zimmermann, F. (2018). Future colliders for particle physics — "big and small". <a href="https://arxiv.org/abs/1801.03170">arXiv:1801.03170</a></li>
-    <li id="ref-pdg-colliders">Shiltsev, V. &amp; Zimmermann, F. (2025). Accelerator physics of colliders. In Particle Data Group, <i>Review of Particle Physics</i>. <a href="https://pdg.lbl.gov/2025/reviews/rpp2025-rev-accel-phys-colliders.pdf">pdg.lbl.gov (PDF)</a></li>
     <li id="ref-penrose1967">Penrose, R. (1967). Twistor algebra. <i>J. Math. Phys.</i> 8, 345. <a href="https://doi.org/10.1063/1.1705200">doi</a></li>
     <li id="ref-penrose1976">Penrose, R. (1976). Nonlinear gravitons and curved twistor theory. <i>Gen. Rel. Grav.</i> 7, 31. <a href="https://doi.org/10.1007/BF00762011">doi</a></li>
+    <li id="ref-penrose1973">Penrose, R. &amp; MacCallum, M. A. H. (1973). Twistor theory: an approach to the quantisation of fields and space-time. <i>Phys. Rep.</i> 6, 241–315. <a href="https://doi.org/10.1016/0370-1573(73)90008-2">doi</a></li>
     <li id="ref-perez2013">Perez, A. (2013). The spin-foam approach to quantum gravity. <i>Living Rev. Relativ.</i> 16, 3. <a href="https://doi.org/10.12942/lrr-2013-3">doi</a> · <a href="https://arxiv.org/abs/1205.2019">arXiv:1205.2019</a></li>
-    <li id="ref-404media2026">404 Media (5 Oct 2026). arXiv is rate limiting submissions because it can't keep up with AI slop. <a href="https://404media.co/arxiv-is-rate-limiting-submissions-because-it-cant-keep-up-with-ai-slop">404media.co</a></li>
     <li id="ref-reisenberger1997">Reisenberger, M. &amp; Rovelli, C. (1997). "Sum over surfaces" form of loop quantum gravity. <i>Phys. Rev. D</i> 56, 3490. <a href="https://doi.org/10.1103/PhysRevD.56.3490">doi</a> · <a href="https://arxiv.org/abs/gr-qc/9612035">arXiv:gr-qc/9612035</a></li>
     <li id="ref-reuter1998">Reuter, M. (1998). Nonperturbative evolution equation for quantum gravity. <i>Phys. Rev. D</i> 57, 971. <a href="https://doi.org/10.1103/PhysRevD.57.971">doi</a> · <a href="https://arxiv.org/abs/hep-th/9605030">arXiv:hep-th/9605030</a></li>
-    <li id="ref-rollingstone2025">Rolling Stone (2025). Elon Musk's Grok 4 AI chatbot claims new technologies. <a href="https://www.rollingstone.com/culture/culture-news/elon-musk-grok-4-ai-chatbot-claims-new-technologies-1235382228/">rollingstone.com</a></li>
+    <li id="ref-rovelli2008">Rovelli, C. (2008). Loop quantum gravity. <i>Living Rev. Relativ.</i> 11, 5. <a href="https://doi.org/10.12942/lrr-2008-5">doi</a></li>
     <li id="ref-rovelli1988">Rovelli, C. &amp; Smolin, L. (1988). Knot theory and quantum gravity. <i>Phys. Rev. Lett.</i> 61, 1155. <a href="https://doi.org/10.1103/PhysRevLett.61.1155">doi</a></li>
     <li id="ref-rovelli1990">Rovelli, C. &amp; Smolin, L. (1990). Loop space representation of quantum general relativity. <i>Nucl. Phys. B</i> 331, 80. <a href="https://doi.org/10.1016/0550-3213(90)90019-A">doi</a></li>
-    <li id="ref-rovelli2008">Rovelli, C. (2008). Loop quantum gravity. <i>Living Rev. Relativ.</i> 11, 5. <a href="https://doi.org/10.12942/lrr-2008-5">doi</a></li>
     <li id="ref-rundown2026">The Rundown AI (27 Nov 2026). Physicist credits GPT-6 Astra in unreviewed quantum gravity paper. <a href="https://www.therundown.ai/news/gpt-6-astra-quantum-gravity-paper">therundown.ai</a></li>
     <li id="ref-scherk1974">Scherk, J. &amp; Schwarz, J. H. (1974). Dual models for non-hadrons. <i>Nucl. Phys. B</i> 81, 118. <a href="https://doi.org/10.1016/0550-3213(74)90010-8">doi</a></li>
     <li id="ref-schwarz1982">Schwarz, J. H. (1982). Superstring theory. <i>Phys. Rep.</i> 89, 223. <a href="https://doi.org/10.1016/0370-1573(82)90087-4">doi</a></li>
     <li id="ref-sciam2026">Scientific American (11 Nov 2026). Scientists confirm OpenAI's blockbuster quantum physics result. <a href="https://www.scientificamerican.com/article/openais-shepherds-affirm-blockbuster-physics-result/">scientificamerican.com</a></li>
+    <li id="ref-sciam2026b">Scientific American (20 Nov 2026). AI just solved the 'real' Navier–Stokes problem. <a href="https://www.scientificamerican.com/article/ai-just-solved-the-real-navier-stokes-problem/">scientificamerican.com</a></li>
+    <li id="ref-pdg-colliders">Shiltsev, V. &amp; Zimmermann, F. (2025). Accelerator physics of colliders. In Particle Data Group, <i>Review of Particle Physics</i>. <a href="https://pdg.lbl.gov/2025/reviews/rpp2025-rev-accel-phys-colliders.pdf">pdg.lbl.gov (PDF)</a></li>
     <li id="ref-smolin2003">Smolin, L. (2003). How far are we from the quantum theory of gravity? <a href="https://arxiv.org/abs/hep-th/0303185">arXiv:hep-th/0303185</a></li>
+    <li id="ref-sorkin2005">Sorkin, R. D. (2005). Causal sets: discrete gravity. In Gomberoff, A. &amp; Marolf, D. (eds.), <i>Lectures on Quantum Gravity</i>, Springer, pp. 305–327 (arXiv 2003). <a href="https://doi.org/10.1007/0-387-24992-3_7">doi</a> · <a href="https://arxiv.org/abs/gr-qc/0309009">arXiv:gr-qc/0309009</a></li>
     <li id="ref-strings2025">Strings 2025 (NYU Abu Dhabi). <a href="https://nyuad.nyu.edu/en/events/2025/january/strings-2025-abu-dhabi.html">nyuad.nyu.edu</a></li>
     <li id="ref-surya2019">Surya, S. (2019). The causal set approach to quantum gravity. <i>Living Rev. Relativ.</i> 22, 5. <a href="https://doi.org/10.1007/s41114-019-0023-1">doi</a> · <a href="https://arxiv.org/abs/1903.11544">arXiv:1903.11544</a></li>
     <li id="ref-szabo2006">Szabo, R. J. (2006). Symmetry, gravity and noncommutativity. <i>Class. Quantum Grav.</i> 23, R199. <a href="https://doi.org/10.1088/0264-9381/23/22/R01">doi</a></li>
-    <li id="ref-theophyseval2026">Chandra, A. R. et al. (2026). TheoPhysEval: assessing AI agents at autonomous theoretical physics problem solving. <a href="https://arxiv.org/abs/2610.16733">arXiv:2610.16733</a></li>
-    <li id="ref-tpbench2025">Chung, D. J. H. et al. (2025). Theoretical Physics Benchmark (TPBench): a dataset and study of AI reasoning capabilities in theoretical physics. <a href="https://arxiv.org/abs/2502.15815">arXiv:2502.15815</a></li>
+    <li id="ref-tomkins2017">Tomkins, A., Zhang, M. &amp; Heavlin, W. D. (2017). Reviewer bias in single- versus double-blind peer review. <i>PNAS</i> 114, 12708–12713. <a href="https://doi.org/10.1073/pnas.1707323114">doi</a></li>
     <li id="ref-vasileiou2013">Vasileiou, V. et al. (2013). Constraints on Lorentz invariance violation from Fermi-LAT observations of gamma-ray bursts. <i>Phys. Rev. D</i> 87, 122001. <a href="https://arxiv.org/abs/1305.3463">arXiv:1305.3463</a></li>
     <li id="ref-verlinde2011">Verlinde, E. (2011). On the origin of gravity and the laws of Newton. <i>JHEP</i> 04, 029. <a href="https://doi.org/10.1007/JHEP04(2011)029">doi</a></li>
-    <li id="ref-visions2025">Buoninfante, L. et al. (2025). Visions in quantum gravity. <i>SciPost Phys. Comm. Rep.</i> 11. <a href="https://doi.org/10.21468/SciPostPhysCommRep.11">doi</a> · <a href="https://arxiv.org/abs/2412.08696">arXiv:2412.08696</a></li>
     <li id="ref-wang2017">Wang, A. (2017). Hořava gravity at a Lifshitz point: a progress report. <i>Int. J. Mod. Phys. D</i> 26, 1730014. <a href="https://doi.org/10.1142/S0218271817300142">doi</a></li>
     <li id="ref-weinberg1979">Weinberg, S. (1979). Ultraviolet divergences in quantum theories of gravitation. In Hawking, S. W. &amp; Israel, W. (eds.), <i>General Relativity: An Einstein Centenary Survey</i>, Cambridge UP, pp. 790–831. <a href="https://inspirehep.net/literature/159043">INSPIRE</a></li>
     <li id="ref-woit2025">Woit, P. (9 Dec 2025). Theoretical physics slop. <i>Not Even Wrong</i> (comment 1 by S. Hossenfelder). <a href="https://www.math.columbia.edu/~woit/wordpress/?p=15362">math.columbia.edu</a></li>
+    <li id="ref-critpt2025">Zhu, M. et al. (2025). Probing the critical point (CritPt) of AI reasoning: a frontier physics research benchmark. <a href="https://arxiv.org/abs/2509.26574v3">arXiv:2509.26574v3</a> (20 Nov 2025; the 5.7% figure first appears in v3, v1–v2 reported 4.0%)</li>
+    <li id="ref-zimmermann2018">Zimmermann, F. (2018). Future colliders for particle physics — "big and small". <i>Nucl. Instrum. Methods A</i> 909, 33–37. <a href="https://doi.org/10.1016/j.nima.2018.01.034">doi</a> · <a href="https://arxiv.org/abs/1801.03170">arXiv:1801.03170</a></li>
   </ol>
 </section>
 
