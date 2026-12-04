@@ -17,7 +17,10 @@ Website: **https://burnycoder.github.io/quantum-gravity-bench/**
   is in sight, so whether physicists take a theory up as a research programme is the bar we can actually measure.
 - **It rewards filtering.** To pass, a lab has to put forward work that independent physicists find worth building on.
   Flooding arXiv does not get there.
-- **Problem-solving benchmarks are saturating; theory generation is untested.** The site's Context section cites the
+- **Problem-solving benchmarks measure solving posed problems, not originating theories.** Scores are rising fast:
+  the best base model reached 5.7% on [CritPt](https://arxiv.org/abs/2509.26574v3) in 2025, while a tool-using agent
+  scored 98% on [TheoPhysEval](https://arxiv.org/abs/2610.16733) in 2026 (its authors infer significant memorization of
+  the literature). We know of no benchmark for originating a research programme. The site's Context section cites the
   sources.
 
 ## Rules v1.0 (summary; the website is authoritative)
@@ -27,8 +30,9 @@ Website: **https://burnycoder.github.io/quantum-gravity-bench/**
   - it has a quantized gravity sector and recovers general relativity in the classical limit;
   - it has **attribution class A** (AI-originated);
   - it reaches milestone **M5**.
-- **Attribution classes** (adapted from the
-  [AI contributions to Erdős problems wiki](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems)):
+- **Attribution classes** (our own scheme, inspired by the contribution categories of the
+  [AI contributions to Erdős problems wiki](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems);
+  the wiki has no "undisclosed" category):
 
   | Class | Meaning |
   |---|---|
@@ -53,20 +57,21 @@ Website: **https://burnycoder.github.io/quantum-gravity-bench/**
   - Independence rules cover authors, institutions, co-authorship and funding.
   - Citation rings are counted as one group.
   - Live [INSPIRE-HEP](https://inspirehep.net) citation counts are shown for context only and never used for scoring.
-- **Proposed expert panel.** A blind, journal-style review protocol modelled on [First Proof](https://arxiv.org/abs/2602.05192).
+- **Proposed expert panel.** A blind, journal-style review protocol modelled on the second batch of
+  [First Proof](https://arxiv.org/abs/2606.18119).
   It is **unstaffed**: no physicist has joined or endorsed it.
 
 ## What is on the site
 
 | Section | Content |
 |---|---|
-| Hero | Animated causal set: Poisson sprinkling into 1+1 Minkowski spacetime with Hasse links ([Bombelli et al. 1987](https://doi.org/10.1103/PhysRevLett.59.521)) |
+| Hero | Animated causal set: Poisson sprinkling (point count capped for performance) into 1+1 Minkowski spacetime with Hasse links ([Bombelli et al. 1987](https://doi.org/10.1103/PhysRevLett.59.521); sprinkling as in [Surya 2019, §3](https://doi.org/10.1007/s41114-019-0023-1)) |
 | Status | Leaderboard for OpenAI, Anthropic, Google DeepMind, xAI, Meta, DeepSeek, Alibaba (Qwen), Moonshot AI and Mistral AI. Watchlist of contested candidates |
 | Milestones | M1–M5, independence rules, rules changelog |
-| Why not experiment | Energy-gap chart and collider-size calculator |
+| Why not experiment | Energy-gap chart (LHC, FCC-hh, highest-energy cosmic rays, Planck energy) and collider-size calculator |
 | Reference programmes | Recognition matrix and timeline for ten approaches, with live INSPIRE citation counts |
 | Desiderata, Panel, Context, Limits & FAQ | Each claim cites a source |
-| References | 96 entries with DOI, arXiv or primary links |
+| References | 108 entries with DOI, arXiv or primary links |
 
 ## Technology
 

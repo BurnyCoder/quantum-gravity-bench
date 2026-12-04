@@ -11,7 +11,8 @@ export const C = 299792458;
 // Light-year = c × one Julian year of 365.25 days (IAU usage) = 9 460 730 472 580 800 m.
 export const LIGHT_YEAR_M = C * 365.25 * 86400;
 // Magnetic rigidity coefficient: p[GeV/c] = 0.299 792 458 · B[T] · ρ[m]. PDG 2025 "Accelerator physics of colliders",
-// Eq. 31.1 prints 0.3; the exact factor is c × 10⁻⁹ (from p = eBρ with p in GeV/c).
+// Eq. 31.1 writes E_b[GeV] = 0.3 Z (Bρ)[T m] with E ≈ pc; for Z = 1 the exact factor is c × 10⁻⁹ (from p = eBρ with p
+// in GeV/c).
 export const RIGIDITY = C * 1e-9;
 
 // ---- Formulas ----

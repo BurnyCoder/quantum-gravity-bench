@@ -2,8 +2,11 @@
 // Global context: causal set theory models spacetime as a locally finite partial order; a standard way to get one that
 // approximates flat spacetime is to sprinkle points uniformly at random (a Poisson process with density proportional
 // to spacetime volume) and order them by the causal relation (Bombelli, Lee, Meyer & Sorkin, PRL 59, 521 (1987);
-// review: Surya, Living Rev. Relativ. 22, 5 (2019), §2). We draw only the *links* (covering relations, the Hasse
-// diagram), and animate light cones: a random event lights up its causal future and past in turn.
+// review: Surya, Living Rev. Relativ. 22, 5 (2019), §3, where Poisson sprinkling is defined). We draw only the *links*
+// (covering relations, the Hasse diagram), and animate light cones: a random event lights up its causal future and
+// past in turn. For performance the point count is clamped to [MIN_POINTS, MAX_POINTS], so the density is exactly
+// proportional to area only inside that range; conditional on the count, the points are i.i.d. uniform, which is
+// exactly a Poisson sprinkling conditioned on N.
 // Accessibility: the canvas is aria-hidden (decorative); the animation pauses via a button, stops off-screen or in a
 // hidden tab, and is a single static frame under prefers-reduced-motion (WCAG 2.2 SC 2.2.2 Pause, Stop, Hide).
 
@@ -13,7 +16,10 @@ const MIN_POINTS = 70, MAX_POINTS = 260;
 const CONE_SPEED = 0.09;      // light-cone growth in px per ms (purely visual)
 const HOLD_MS = 1400;         // pause after a cone has swept the canvas
 
-/** Poisson-distributed integer with mean `lambda` (Knuth's multiplication method; fine for lambda < ~700). */
+/**
+ * Poisson-distributed integer with mean `lambda` (Knuth's multiplication method). exp(-lambda) underflows to 0 near
+ * lambda ≈ 745, after which the result is no longer Poisson; harmless here because any count above MAX_POINTS is clamped.
+ */
 function poisson(lambda) {
   const limit = Math.exp(-lambda);
   let k = 0, p = 1;
