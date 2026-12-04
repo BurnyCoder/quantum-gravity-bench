@@ -4,8 +4,10 @@
 // citations excluding self-citations — with ONE batched request per page load and a 24-hour localStorage cache.
 // Counts are context only and never used for scoring (see #milestones).
 // API: https://github.com/inspirehep/rest-api-doc (search endpoint /api/literature, `q`, `size`, `fields`; rate limit
-// 15 requests / 5 s per IP). The API sends `Access-Control-Allow-Origin: *`, so a plain GET works from the browser.
-// Self-citation definition (any shared author): https://help.inspirehep.net/knowledge-base/citation-metrics/
+// 15 requests / 5 s per IP). CORS is not documented there, but the API was observed (2026-12-03) to send
+// `Access-Control-Allow-Origin: *`, so a plain GET works from the browser.
+// Self-citations, per INSPIRE: citations from papers by the cited paper's authors or their co-authors on any paper;
+// for papers with more than 20 authors the collaboration name is used. https://help.inspirehep.net/knowledge-base/citation-metrics/
 
 const API = 'https://inspirehep.net/api/literature';
 const CACHE_KEY = 'qgb-inspire-v1';
