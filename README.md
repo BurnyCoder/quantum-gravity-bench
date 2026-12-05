@@ -1,7 +1,6 @@
 # Quantum Gravity Bench
 
-**Can an AI system originate a novel theory of quantum gravity that the physics community accepts as a research
-programme on the level of loop quantum gravity, causal sets, causal dynamical triangulations or string theory?**
+**LLMs are solving Riemann hypothesis, but are they solving the biggest problems in physics? Let's measure it using quantum gravity bench: Can an AI system originate a novel theory of quantum gravity that the physics community accepts as a research programme on the level of loop quantum gravity, causal sets, causal dynamical triangulations or string theory? A grand-challenge benchmark. Score so far: 0.**
 
 Status (rules v1.0, checked 2026-12-03): **0 of 9 tracked AI labs have passed.**
 
